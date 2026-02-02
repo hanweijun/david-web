@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>David's Game Studio | Awesome Games for Kids</title>
+    <meta
+      name="description"
+      content="Welcome to David's Game Studio! The coolest place to play fun shooting games and arcade classics."
+    />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Poppins:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="logo">DAVID'S <span class="highlight">GAME STUDIO</span></div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#games">GAMES</a></li>
+          <li><a href="#about">ABOUT ME</a></li>
+          <li><a href="#contact" class="btn-nav">PLAY NOW</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-menu-btn" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero-section">
+        <div class="hero-bg">
+          <img
+            src="assets/images/hero-bg.png"
+            alt="David's Game Studio Background"
+          />
+        </div>
+        <div class="hero-content">
+          <h1>WELCOME TO THE <br /><span class="neon-text">FUN ZONE</span></h1>
+          <p>Play the coolest shooting games and blast away boredom!</p>
+          <a href="#games" class="btn-primary">START PLAYING</a>
+        </div>
+      </section>
+
+      <section id="games" class="games-section">
+        <h2 class="section-title">
+          MY <span class="highlight">EPIC GAMES</span>
+        </h2>
+
+        <div class="games-grid">
+          <!-- Game Card 1 -->
+          <article class="game-card">
+            <div class="game-image">
+              <img
+                src="assets/images/game-space.png"
+                alt="Asteroid Blaster Game"
+              />
+              <div class="game-overlay">
+                <button class="btn-play" id="play-asteroid-blaster">PLAY NOW</button>
+              </div>
+            </div>
+            <div class="game-info">
+              <h3>ASTEROID BLASTER</h3>
+              <p class="game-desc">
+                Shoot lasers and dodge the smiling rocks! How long can you
+                survive?
+              </p>
+              <div class="game-tags">
+                <span class="tag">Shooter</span>
+                <span class="tag">Space</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Game Card 2 -->
+          <article class="game-card">
+            <div class="game-image">
+              <img
+                src="assets/images/game-robot.png"
+                alt="Robo Jump & Shoot Game"
+              />
+              <div class="game-overlay">
+                <button class="btn-play">PLAY NOW</button>
+              </div>
+            </div>
+            <div class="game-info">
+              <h3>ROBO RUMBLE</h3>
+              <p class="game-desc">
+                Help Robo jump across platforms and blast water at targets!
+              </p>
+              <div class="game-tags">
+                <span class="tag">Platformer</span>
+                <span class="tag">Adventure</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Game Card 3 -->
+          <article class="game-card">
+            <div class="game-image">
+              <img
+                src="assets/images/game-target.png"
+                alt="Carnival Target Practice Game"
+              />
+              <div class="game-overlay">
+                <button class="btn-play">PLAY NOW</button>
+              </div>
+            </div>
+            <div class="game-info">
+              <h3>DUCK HUNT 3000</h3>
+              <p class="game-desc">
+                The classic carnival game! Hit the moving ducks to win big
+                scores.
+              </p>
+              <div class="game-tags">
+                <span class="tag">Target Practice</span>
+                <span class="tag">Arcade</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="about-section">
+        <div class="about-container">
+          <h2>ABOUT THE <span class="highlight">CREATOR</span></h2>
+          <div class="about-content">
+            <div class="avatar-placeholder">
+              <span>D</span>
+            </div>
+            <div class="text">
+              <p>Hi! I'm David. I'm 11 years old and I love making games.</p>
+              <p>
+                I build web games because they are easy to share with friends.
+                My favorite games are shooters where you have to be fast and
+                accurate. Have fun playing!
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="main-footer">
+      <p>&copy; 2026 David's Game Studio. All Rights Reserved.</p>
+      <p>Keep Gaming!</p>
+    </footer>
+
+    <!-- Game Modal -->
+    <div id="game-modal" class="game-modal">
+      <div class="modal-content">
+        <button id="close-modal" class="close-modal">&times;</button>
+        <h2 class="section-title" style="font-size: 2rem; margin-bottom: 1rem;">
+          ASTEROID <span class="highlight">BLASTER</span>
+        </h2>
+        <canvas id="game-canvas" width="600" height="400"></canvas>
+        <div class="game-controls">
+          <p><span>WASD / ARROWS</span> to Move | <span>SPACE</span> to Shoot | <span>R</span> to Restart</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="asteroid_blaster.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
